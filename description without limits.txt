@@ -1,0 +1,5 @@
+This is CHAOS Nexus, a Python-built tool for Termux, with Linux compatibility—and honestly, compatibility with anything that can run Python.
+
+This was made as a tool connection platform so I can stay connected with what I love: coding. We're always working on something new and trying to be better.
+
+Please try our tool, and if you like it, check back for regular updates!
